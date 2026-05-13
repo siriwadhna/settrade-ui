@@ -1,0 +1,2 @@
+# Ignore configuration with secrets
+config.py

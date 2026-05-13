@@ -1,8 +1,10 @@
+import os
+
 # Sandbox Configuration for Settrade Open API
-# Update these values with your own sandbox credentials
-APP_ID = "zg06sXSKtZCQrasi"
-APP_SECRET = "AOMZXXrsqOopjDm45fAIIMWaFRaonAtBCsCR4jm2QcIH"
-ACCOUNT_NO = "oddie-E"
-BROKER_ID = "SANDBOX"
-APP_CODE = "SANDBOX"
-PIN = "000000"  # Confirmed working for this sandbox account
+# Update these values with your own sandbox credentials via environment variables
+APP_ID = os.getenv("SETTRADE_APP_ID")
+APP_SECRET = os.getenv("SETTRADE_APP_SECRET")
+ACCOUNT_NO = os.getenv("SETTRADE_ACCOUNT_NO")
+BROKER_ID = os.getenv("SETTRADE_BROKER_ID")
+APP_CODE = os.getenv("SETTRADE_APP_CODE")
+PIN = os.getenv("SETTRADE_PIN", "000000")  # Default PIN for sandbox
